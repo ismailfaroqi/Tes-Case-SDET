@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.14.0 on win32)" generated="2026-03-05T11:02:11.194937" rpa="false" schemaversion="5">
+<suite id="s1" name="Tests" source="C:\Users\Advan\Documents\Robot\robot-api-project\tests">
+<suite id="s1-s1" name="User Api Test" source="C:\Users\Advan\Documents\Robot\robot-api-project\tests\user_api_test.robot">
+<test id="s1-s1-t1" name="GET Single User" line="5">
+<kw name="Given User set API endpoint">
+<msg time="2026-03-05T11:02:11.323282" level="FAIL">No keyword with name 'Given User set API endpoint' found.</msg>
+<status status="FAIL" start="2026-03-05T11:02:11.322648" elapsed="0.000804">No keyword with name 'Given User set API endpoint' found.</status>
+</kw>
+<kw name="When User send GET request for single user with id 2">
+<status status="NOT RUN" start="2026-03-05T11:02:11.324279" elapsed="0.000089"/>
+</kw>
+<kw name="Then Response status code should be 200">
+<status status="NOT RUN" start="2026-03-05T11:02:11.324938" elapsed="0.000052"/>
+</kw>
+<kw name="And Response should contain user id 2">
+<status status="NOT RUN" start="2026-03-05T11:02:11.325492" elapsed="0.000061"/>
+</kw>
+<status status="FAIL" start="2026-03-05T11:02:11.318507" elapsed="0.007790">No keyword with name 'Given User set API endpoint' found.</status>
+</test>
+<test id="s1-s1-t2" name="POST Create User" line="11">
+<kw name="Given User set API endpoint">
+<msg time="2026-03-05T11:02:11.329841" level="FAIL">No keyword with name 'Given User set API endpoint' found.</msg>
+<status status="FAIL" start="2026-03-05T11:02:11.329730" elapsed="0.000241">No keyword with name 'Given User set API endpoint' found.</status>
+</kw>
+<kw name="When User send POST request to create user &quot;morpheus&quot; with job &quot;leader&quot;">
+<status status="NOT RUN" start="2026-03-05T11:02:11.330682" elapsed="0.000062"/>
+</kw>
+<kw name="Then Response status code should be 201">
+<status status="NOT RUN" start="2026-03-05T11:02:11.331369" elapsed="0.000073"/>
+</kw>
+<kw name="And Response should contain name &quot;morpheus&quot;">
+<status status="NOT RUN" start="2026-03-05T11:02:11.331954" elapsed="0.000049"/>
+</kw>
+<status status="FAIL" start="2026-03-05T11:02:11.327419" elapsed="0.005274">No keyword with name 'Given User set API endpoint' found.</status>
+</test>
+<status status="FAIL" start="2026-03-05T11:02:11.313698" elapsed="0.021095"/>
+</suite>
+<status status="FAIL" start="2026-03-05T11:02:11.199390" elapsed="0.137374"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="2" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Tests" id="s1" pass="0" fail="2" skip="0">Tests</stat>
+<stat name="User Api Test" id="s1-s1" pass="0" fail="2" skip="0">Tests.User Api Test</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2026-03-05T11:02:11.316792" level="ERROR">Error in file 'C:\Users\Advan\Documents\Robot\robot-api-project\tests\user_api_test.robot' on line 2: Resource file '..\resources\user_api_steps.robot' does not exist.</msg>
+</errors>
+</robot>
